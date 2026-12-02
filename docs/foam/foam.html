@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="塩釜みなとフェスティバルのお問い合わせ。">
+  <title>お問い合わせ | 塩釜みなとフェスティバル</title>
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/site.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="../top/top.html"><img src="../images/logo.svg" alt="" width="44" height="44"><span>塩釜みなと<br>フェスティバル</span></a>
+    <nav aria-label="メインメニュー"><a href="../top/top.html">ホーム</a><a href="../event/event.html">イベント・飲食</a><a href="../access/access.html">アクセス・注意事項</a><a href="../foam/foam.html" aria-current="page">お問い合わせ</a></nav>
+  </div></header>
+  <main id="main">
+    <section class="page-head"><div class="wrap">
+      <p class="eyebrow">CONTACT</p><h1>お問い合わせ</h1><p>イベントに関するお問い合わせ窓口です。</p>
+    </div></section>
+    <div class="wrap section form-wrap">
+      <form id="contact" method="post" aria-describedby="contact-note">
+        <p class="form-note" id="contact-note">お問い合わせの受付は準備中です。</p>
+        <fieldset disabled aria-label="お問い合わせの入力項目">
+          <label for="name">お名前 <span class="required">必須</span></label>
+          <input id="name" name="name" autocomplete="name" maxlength="100" required>
+          <label for="email">メールアドレス <span class="required">必須</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+          <label for="message">お問い合わせ内容 <span class="required">必須</span></label>
+          <textarea id="message" name="message" rows="7" maxlength="3000" required></textarea>
+          <details><summary>個人情報の取り扱い</summary><p>入力されたお名前・メールアドレス・お問い合わせ内容は、お問い合わせへの対応に利用します。</p></details>
+          <label class="check"><input type="checkbox" name="consent" value="yes" required>個人情報の取り扱いに同意する</label>
+          <button class="button primary" type="submit">送信する</button>
+        </fieldset>
+        <p id="form-status" role="status" tabindex="-1"></p>
+        <noscript><p>フォームを送信するには JavaScript を有効にしてください。</p></noscript>
+      </form>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner">
+    <a class="brand" href="../top/top.html"><img src="../images/logo.svg" alt="" width="40" height="40"><span>塩釜みなとフェスティバル</span></a>
+    <small>© 塩釜みなとフェスティバル</small>
+    <a href="#top">ページ上部へ</a>
+  </div></footer>
+  <script src="../js/contact.js" defer></script>
+</body>
+</html>
